@@ -1,4 +1,4 @@
-I build backend services and data-heavy web frontends in Java, Python, and
+I currently build backend services and data-heavy web frontends in Java, Python, and
 TypeScript.
 
 Since 2021, I've worked on scientific data platforms, mostly for ESA and NASA ADS, including:
