@@ -1,5 +1,4 @@
-Software engineer at [Winter Way](https://www.winterway.eu). I build
-backend services and data-heavy web frontends, mostly in Java, Python, and
+I build backend services and data-heavy web frontends in Java, Python, and
 TypeScript.
 
 Since 2021, I've worked on scientific data platforms, mostly for ESA and NASA ADS, including:
